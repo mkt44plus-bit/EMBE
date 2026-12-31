@@ -20,8 +20,8 @@ import java.util.List;
 
 public class AboutSimpleSettingsPresenter extends BasePresenter<Void> {
     /**
-     * EMBE(about-growth): rows the phone adds at the end of its About ("Star EMBE on
-     * GitHub", "Share EMBE"). They live in the phone flavor with its own strings;
+     * EMBEEE(about-growth): rows the phone adds at the end of its About ("Star EMBEEE on
+     * GitHub", "Share EMBEEE"). They live in the phone flavor with its own strings;
      * the TV flavors never set this.
      */
     public interface PhoneExtraRows {
@@ -68,7 +68,7 @@ public class AboutSimpleSettingsPresenter extends BasePresenter<Void> {
     }
 
     /**
-     * EMBE(settings): the phone's About. The TV one is titled "EMBE MOD 1.9.0" (the "MOD"
+     * EMBEEE(settings): the phone's About. The TV one is titled "EMBEEE MOD 1.9.0" (the "MOD"
      * hard-coded for upstream's unofficial builds) and offers "Enable global search (firmware
      * support needed)" - an installer for the Android TV / Fire TV voice-search bridge apps. Here:
      * the version on the update row, the update switch, and where the source and licence live.

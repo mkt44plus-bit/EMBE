@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  EMBE(page-load-errors): the first-page failure state of the channel and uploads/playlist
+  EMBEEE(page-load-errors): the first-page failure state of the channel and uploads/playlist
   pages - the Home feed's empty state (activity_mobile_browse.xml, mobile_error_container) with
   the same icon, type and Try again button. Shown over the grid's area with the grid GONE; it
   does not consume touches, so pull-to-refresh still reaches the SwipeRefreshLayout beneath.
@@ -33,7 +33,7 @@
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/mobile_page_load_state_action"
-        style="@style/Widget.EMBE.Button.Pill"
+        style="@style/Widget.EMBEEE.Button.Pill"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Chung -->
-    <string name="mobile_settings_restart_needed">Khởi động lại EMBE để áp dụng thay đổi này</string>
+    <string name="mobile_settings_restart_needed">Khởi động lại EMBEEE để áp dụng thay đổi này</string>
     <string name="mobile_settings_restart">Khởi động lại</string>
     <string name="mobile_settings_off">Tắt</string>
     <string name="mobile_settings_more">Thêm</string>
@@ -125,9 +125,9 @@
     <string name="mobile_settings_watch_history_auto">Theo cài đặt YouTube của tôi</string>
     <string name="mobile_settings_watch_history_auto_desc">Được lưu nếu tài khoản YouTube của bạn có giữ lịch sử</string>
     <string name="mobile_settings_watch_history_on">Luôn lưu</string>
-    <string name="mobile_settings_watch_history_on_desc">Bật lại lịch sử xem YouTube mỗi lần mở EMBE</string>
+    <string name="mobile_settings_watch_history_on_desc">Bật lại lịch sử xem YouTube mỗi lần mở EMBEEE</string>
     <string name="mobile_settings_watch_history_off">Không lưu</string>
-    <string name="mobile_settings_watch_history_off_desc">EMBE ngừng báo cho YouTube biết bạn xem gì</string>
+    <string name="mobile_settings_watch_history_off_desc">EMBEEE ngừng báo cho YouTube biết bạn xem gì</string>
     <string name="mobile_settings_clear_watch_history">Xóa lịch sử xem</string>
     <string name="mobile_settings_clear_watch_history_summary">Xóa các video đã xem khỏi lịch sử YouTube của bạn</string>
     <string name="mobile_settings_clear_watch_history_confirm">Xóa lịch sử xem?</string>
@@ -137,7 +137,7 @@
     <string name="mobile_settings_clear_search_history">Xóa lịch sử tìm kiếm</string>
     <string name="mobile_settings_clear_search_history_summary">Xóa các từ khóa đã lưu trên điện thoại này</string>
     <string name="mobile_settings_clear_search_history_confirm">Xóa lịch sử tìm kiếm?</string>
-    <string name="mobile_settings_clear_search_history_body">Các từ khóa EMBE đã lưu trên máy này sẽ bị xóa. Không thể hoàn tác.</string>
+    <string name="mobile_settings_clear_search_history_body">Các từ khóa EMBEEE đã lưu trên máy này sẽ bị xóa. Không thể hoàn tác.</string>
 
     <!-- Sao lưu -->
     <string name="mobile_settings_backup_now">Sao lưu ngay</string>
@@ -147,7 +147,7 @@
     <string name="mobile_settings_restore_summary">Từ bản sao lưu trong %1$s</string>
     <string name="mobile_settings_auto_backup">Sao lưu tự động</string>
     <string name="mobile_settings_auto_backup_off">Không bao giờ</string>
-    <string name="mobile_settings_backup_note">Bản sao lưu chứa mọi thứ bạn thiết lập trong EMBE. Những gì thuộc về tài khoản YouTube, như đăng ký và lịch sử, vẫn nằm ở đó.</string>
+    <string name="mobile_settings_backup_note">Bản sao lưu chứa mọi thứ bạn thiết lập trong EMBEEE. Những gì thuộc về tài khoản YouTube, như đăng ký và lịch sử, vẫn nằm ở đó.</string>
 
     <!-- Phát -->
     <string name="mobile_settings_video_ends">Khi video kết thúc</string>
@@ -166,7 +166,7 @@
     <string name="mobile_settings_remember_speed_video">Cho từng video</string>
     <string name="mobile_settings_remember_speed_all">Giống nhau cho mọi video</string>
     <string name="mobile_settings_remember_speed_none">Không ghi nhớ</string>
-    <string name="mobile_settings_remember_speed_none_desc">Về 1x mỗi lần mở EMBE</string>
+    <string name="mobile_settings_remember_speed_none_desc">Về 1x mỗi lần mở EMBEEE</string>
     <string name="mobile_settings_speed_list">Tốc độ dưới mục Tốc độ khác</string>
     <string name="mobile_settings_speed_list_basic">Danh sách ngắn</string>
     <string name="mobile_settings_speed_list_fine">Bước tinh chỉnh</string>
@@ -203,7 +203,7 @@
     <string name="mobile_settings_loudness">Cân bằng âm lượng</string>
     <string name="mobile_settings_loudness_summary">Hạ các video lớn tiếng về mức chuẩn của YouTube</string>
     <string name="mobile_settings_player_volume">Âm lượng trình phát</string>
-    <string name="mobile_settings_quality_data_saver_note">Khi Tiết kiệm dữ liệu của Android bật, EMBE tải đệm ít hơn trên dữ liệu di động.</string>
+    <string name="mobile_settings_quality_data_saver_note">Khi Tiết kiệm dữ liệu của Android bật, EMBEEE tải đệm ít hơn trên dữ liệu di động.</string>
 
     <!-- Phụ đề -->
     <string name="mobile_settings_caption_style">Kiểu</string>
@@ -239,7 +239,7 @@
     <string name="mobile_settings_dearrow_note">DeArrow nhận mã ID của các video bạn thấy trong danh sách.</string>
 
     <!-- Nâng cao -->
-    <string name="mobile_settings_advanced_note">Đa số mọi người không cần các mục này. Chúng thay đổi cách EMBE phát trực tuyến và kết nối.</string>
+    <string name="mobile_settings_advanced_note">Đa số mọi người không cần các mục này. Chúng thay đổi cách EMBEEE phát trực tuyến và kết nối.</string>
     <string name="mobile_settings_streaming">Phát trực tuyến</string>
     <string name="mobile_settings_video_format">Định dạng video</string>
     <string name="mobile_settings_buffer">Bộ đệm</string>
@@ -271,7 +271,7 @@
     <string name="mobile_settings_chapter_popup_summary">Hiện tên từng chương khi nó bắt đầu. Chạm để nhảy sang chương kế</string>
     <string name="mobile_settings_network">Mạng</string>
     <string name="mobile_settings_proxy">Proxy web</string>
-    <string name="mobile_settings_proxy_summary">Đưa lưu lượng EMBE qua proxy HTTP hoặc SOCKS</string>
+    <string name="mobile_settings_proxy_summary">Đưa lưu lượng EMBEEE qua proxy HTTP hoặc SOCKS</string>
     <string name="mobile_settings_dns">Tìm máy chủ YouTube</string>
     <string name="mobile_settings_dns_ipv4">Ưu tiên IPv4</string>
     <string name="mobile_settings_dns_ipv4_desc">Mặc định. Chữa các mạng IPv6 bị lỗi</string>

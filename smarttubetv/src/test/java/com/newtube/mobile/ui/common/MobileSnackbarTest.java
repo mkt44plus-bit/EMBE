@@ -60,7 +60,7 @@ public class MobileSnackbarTest {
             });
         }
         host = Robolectric.buildActivity(Activity.class).setup().get();
-        host.setTheme(R.style.Theme_EMBE);
+        host.setTheme(R.style.Theme_EMBEEE);
         sheet = Robolectric.buildActivity(MobileAppDialogActivity.class).get();
         ShadowToast.reset();
     }

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  EMBE adaptive-icon foreground (stmobile flavor).
+  EMBEEE adaptive-icon foreground (stmobile flavor).
 
-  EMBE mark: the play-tube triangle from the NEWTUBE (NewPipe fork) brand,
+  EMBEEE mark: the play-tube triangle from the NEWTUBE (NewPipe fork) brand,
   white, optically centred inside the 66x66 adaptive safe zone (viewport 108,
   safe area ~21..87). The original NewPipe glyph is drawn in a 100x100 box
   (bounds ~x 23.9..90.8, y 10.2..89.1); a group scales it by 0.71 and recentres

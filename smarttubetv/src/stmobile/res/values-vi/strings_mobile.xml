@@ -158,8 +158,8 @@
     <string name="mobile_signin_step1_title">Chạm “Tiếp tục với Google”</string>
     <string name="mobile_signin_step1_caption">Trang đăng nhập Google sẽ mở ngay tại đây.</string>
     <string name="mobile_signin_step2_title">Chọn tài khoản và cho phép truy cập</string>
-    <string name="mobile_signin_step2_caption">Trang có thể nhắc đến TV hoặc thiết bị khác — điều đó bình thường: EMBE đăng nhập y như một chiếc TV, nên mật khẩu của bạn không bao giờ đi qua ứng dụng.</string>
-    <string name="mobile_signin_step3_title">Quay lại EMBE</string>
+    <string name="mobile_signin_step2_caption">Trang có thể nhắc đến TV hoặc thiết bị khác — điều đó bình thường: EMBEEE đăng nhập y như một chiếc TV, nên mật khẩu của bạn không bao giờ đi qua ứng dụng.</string>
+    <string name="mobile_signin_step3_title">Quay lại EMBEEE</string>
     <string name="mobile_signin_step3_caption">Đăng nhập tự hoàn tất — không cần làm gì thêm.</string>
     <string name="mobile_signin_code_label">Google sẽ hiện mã này — kiểm tra cho khớp nhé:</string>
     <string name="mobile_signin_copy_hint">Chạm vào mã để sao chép</string>
@@ -349,13 +349,13 @@
 
     <!-- Cập nhật ứng dụng -->
     <string name="mobile_update_checking">Đang kiểm tra cập nhật&#8230;</string>
-    <string name="mobile_update_up_to_date">EMBE đã là bản mới nhất</string>
+    <string name="mobile_update_up_to_date">EMBEEE đã là bản mới nhất</string>
     <string name="mobile_update_version">Phiên bản %1$s</string>
     <string name="mobile_update_check_failed_title">Không kiểm tra được cập nhật</string>
     <string name="mobile_update_check_failed_body">Kiểm tra kết nối rồi thử lại.</string>
     <string name="mobile_update_available_title">Có bản cập nhật</string>
-    <string name="mobile_update_app_version">EMBE %1$s</string>
-    <string name="mobile_update_app_version_size">EMBE %1$s · %2$s</string>
+    <string name="mobile_update_app_version">EMBEEE %1$s</string>
+    <string name="mobile_update_app_version_size">EMBEEE %1$s · %2$s</string>
     <string name="mobile_update_metered">Bạn đang dùng dữ liệu di động.</string>
     <string name="mobile_update_whats_new_in">Có gì mới trong %1$s</string>
     <string name="mobile_update_release_notes">Ghi chú phát hành đầy đủ</string>
@@ -365,26 +365,26 @@
     <string name="mobile_update_progress">%1$s / %2$s</string>
     <string name="mobile_update_cancel">Hủy</string>
     <string name="mobile_update_download_failed_title">Tải chưa hoàn tất</string>
-    <string name="mobile_update_download_failed_body">Thử lại, hoặc lấy EMBE %1$s trên GitHub.</string>
+    <string name="mobile_update_download_failed_body">Thử lại, hoặc lấy EMBEEE %1$s trên GitHub.</string>
     <string name="mobile_update_install_failed_title">Không mở được trình cài</string>
     <string name="mobile_update_github">Mở GitHub</string>
     <string name="mobile_update_try_again">Thử lại</string>
     <string name="mobile_update_ready_title">Sẵn sàng cài đặt</string>
     <string name="mobile_update_install">Cài đặt</string>
-    <string name="mobile_update_permission_title">Cho phép EMBE cài bản cập nhật</string>
+    <string name="mobile_update_permission_title">Cho phép EMBEEE cài bản cập nhật</string>
     <string name="mobile_update_permission_body">Android chỉ hỏi một lần. Ở màn hình kế, bật “Cho phép từ nguồn này” rồi quay lại: bản cập nhật sẽ cài ngay.</string>
     <string name="mobile_update_open_settings">Mở cài đặt</string>
     <string name="mobile_update_not_now">Không phải bây giờ</string>
     <string name="mobile_update_done">Xong</string>
     <string name="mobile_update_whats_new">Có gì mới</string>
-    <string name="mobile_update_updated">Đã cập nhật lên EMBE %1$s</string>
+    <string name="mobile_update_updated">Đã cập nhật lên EMBEEE %1$s</string>
     <string name="mobile_update_downloaded">Đã tải bản cập nhật</string>
     <string name="mobile_update_row_available">Có bản cập nhật</string>
     <string name="mobile_update_row_downloading">Đang tải bản cập nhật</string>
-    <string name="mobile_update_row_downloading_percent">EMBE %1$s · %2$d%%</string>
+    <string name="mobile_update_row_downloading_percent">EMBEEE %1$s · %2$d%%</string>
     <string name="mobile_update_row_ready">Bản cập nhật sẵn sàng cài đặt</string>
     <string name="mobile_update_channel_name">Cập nhật ứng dụng</string>
-    <string name="mobile_update_channel_desc">Đang tải bản cập nhật EMBE</string>
+    <string name="mobile_update_channel_desc">Đang tải bản cập nhật EMBEEE</string>
 
     <!-- Giao diện -->
     <string name="mobile_theme">Giao diện</string>
@@ -395,11 +395,11 @@
     <string name="mobile_theme_pure_black_summary">Dùng đen thay vì xám tối khi app ở chế độ tối. Tiết kiệm pin trên màn hình OLED</string>
 
     <!-- Giới thiệu -->
-    <string name="mobile_about_star">Thêm sao EMBE trên GitHub</string>
+    <string name="mobile_about_star">Thêm sao EMBEEE trên GitHub</string>
     <string name="mobile_about_star_desc">Miễn phí và mã nguồn mở. Một sao giúp nhiều người tìm thấy nó hơn</string>
-    <string name="mobile_about_share">Chia sẻ EMBE</string>
+    <string name="mobile_about_share">Chia sẻ EMBEEE</string>
     <string name="mobile_about_share_desc">Gửi liên kết cho người có thể thích nó</string>
-    <string name="mobile_about_share_text">EMBE — trình phát YouTube cho điện thoại, xây trên SmartTube: %1$s</string>
+    <string name="mobile_about_share_text">EMBEEE — trình phát YouTube cho điện thoại, xây trên SmartTube: %1$s</string>
     <string name="sabr_vod_option">Ưu tiên SABR kể cả khi liên kết hoạt động (thử nghiệm; VOD tiếp theo)</string>
     <string name="sabr_vod_stopped">Phát SABR thử nghiệm đã dừng. Chạm phát để thử lại, hoặc tắt SABR trong Cài đặt.</string>
 </resources>

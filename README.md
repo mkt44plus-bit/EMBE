@@ -1,13 +1,13 @@
 <p align="center"><b>EMBE</b></p>
 <h4 align="center">Trình phát YouTube cho điện thoại — giao diện tiếng Việt, theme vàng.</h4>
 
-EMBE là bản fork cá nhân của [NewTube](https://github.com/aleixrodriala/newtube)
+EMBEEE là bản fork cá nhân của [NewTube](https://github.com/aleixrodriala/newtube)
 ("SmartTube for phones"), xây trên engine [SmartTube](https://github.com/yuliskov/SmartTube)
 của [@yuliskov](https://github.com/yuliskov).
 
 **Điểm khác so với NewTube gốc:**
 
-- Tên app: **EMBE** (`app.embe.embe`)
+- Tên app: **EMBEEE** (`app.embe.embe`)
 - Theme vàng gold, icon tròn vàng + tam giác phát trắng
 - **Giao dịch tiếng Việt đầy đủ** (hơn 650 chuỗi UI: trình phát, bình luận, cài đặt, cập nhật, đăng nhập)
 - Kênh cập nhật riêng: bản mới phát hành tại [Releases của repo này](https://github.com/mkt44plus-bit/EMBE/releases) —
