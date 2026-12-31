@@ -3,8 +3,8 @@
     <!-- NEWTUBE(theme): these are the LIGHT values; values-night/colors_mobile.xml holds the dark
          ones (the palette the app shipped before the Theme setting, unchanged). A colour with no
          night entry is the same in both themes: the accent, and everything drawn over pictures. -->
-    <color name="mobile_color_primary">#FF0000</color>
-    <color name="mobile_color_primary_dark">#CC0000</color>
+    <color name="mobile_color_primary">#F9A825</color>
+    <color name="mobile_color_primary_dark">#CC8F00</color>
     <!-- Cast: the only place the app tints an icon to show a live connection. Was the stock
          Material pink (#FF4081) inherited from the theme's colorAccent, which leaked into
          every checkbox, radio, caret and untinted spinner - see Theme.NewTube. -->
@@ -19,7 +19,7 @@
     <!-- NEWTUBE(seek bar): YouTube's red since its 2024 refresh, the seek bar's played colour
          (PlayerTimeBar.PLAYED_COLOR), so every progress line - watched bars on thumbnails, the
          mini player's - matches the player's. -->
-    <color name="mobile_color_progress">#FF0033</color>
+    <color name="mobile_color_progress">#F9A825</color>
     <color name="mobile_color_placeholder">#E5E5E5</color>
     <!-- NEWTUBE(motion): the light that sweeps over skeleton blocks (ShimmerLinearLayout). -->
     <color name="mobile_color_skeleton_highlight">#F6F6F6</color>

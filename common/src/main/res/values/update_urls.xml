@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="update_urls">
-        <!-- NEWTUBE(phone-only): updates come from our own repo, not upstream SmartTube TV. -->
-        <!-- The latest published release's manifest (release.yml attaches it to every tag build). -->
-        <item>https://github.com/aleixrodriala/newtube/releases/latest/download/newtube.json</item>
-        <!-- The "latest" pre-release feed that 1.10.3 and older read; update-feed.yml keeps it in step. -->
-        <item>https://github.com/aleixrodriala/newtube/releases/download/latest/newtube.json</item>
+        <!-- EMBE: updates come from our own git repository (GitHub Releases).
+             Same manifest format as upstream (embe.json, see release script).
+             Repo: github.com/mkt44plus-bit/EMBE (public). -->
+        <item>https://github.com/mkt44plus-bit/EMBE/releases/latest/download/embe.json</item>
+        <item>https://github.com/mkt44plus-bit/EMBE/releases/download/latest/embe.json</item>
     </string-array>
 </resources>
