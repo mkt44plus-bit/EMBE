@@ -1,3 +1,405 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="mobile_player_back">Quay lại</string>
+    <string name="mobile_player_minimize">Thu nhỏ</string>
+    <string name="mobile_player_play">Phát</string>
+    <string name="mobile_player_pause">Tạm dừng</string>
+    <string name="mobile_player_replay">Phát lại</string>
+    <string name="mobile_player_fullscreen">Bật/tắt toàn màn hình</string>
+    <string name="mobile_player_quality">Chất lượng</string>
+    <string name="mobile_player_audio_track">Âm thanh</string>
+    <string name="mobile_player_subtitles">Phụ đề</string>
+    <string name="mobile_player_speed">Tốc độ phát</string>
+    <string name="mobile_player_chapter_button">Chương: %1$s. Xem tất cả các chương</string>
+    <string name="mobile_player_release_to_cancel">Thả tay để hủy</string>
+    <string name="mobile_player_pip">Ảnh trong ảnh</string>
+    <string name="mobile_player_previous">Trước</string>
+    <string name="mobile_player_next">Tiếp</string>
+    <string name="mobile_playlist_play_all">Phát tất cả</string>
+    <string name="mobile_playlist_shuffle">Phát ngẫu nhiên</string>
+    <string name="mobile_player_zoom_fill">Đã phóng lấp đầy</string>
+    <string name="mobile_player_zoom_original">Gốc</string>
+
+    <!-- Menu cuối trình phát -->
+    <string name="mobile_player_more">Tuỳ chọn khác</string>
+    <string name="mobile_menu_more">Thêm</string>
+    <string name="mobile_quality_auto_current">Tự động (%1$s)</string>
+    <string name="mobile_quality_auto_short">Tự động</string>
+    <string name="mobile_menu_repeat">Chế độ lặp</string>
+    <string name="mobile_menu_shuffle">Phát ngẫu nhiên</string>
+    <string name="mobile_menu_zoom">Thu phóng</string>
+    <string name="mobile_menu_background">Phát trong nền</string>
+    <string name="mobile_menu_stats">Thống kê kỹ thuật</string>
+    <string name="mobile_menu_playlist_add">Lưu vào danh sách phát</string>
+    <string name="mobile_menu_queue">Hàng đợi phát</string>
+    <string name="mobile_menu_on">Bật</string>
+    <string name="mobile_menu_off">Tắt</string>
+
+    <!-- Thông báo phát trong nền -->
+    <string name="mobile_playback_channel_name">Đang phát</string>
+    <string name="mobile_playback_channel_desc">Điều khiển phát trong nền</string>
+
+    <!-- Trang xem -->
+    <string name="mobile_watch_like">Thích</string>
+    <string name="mobile_watch_dislike">Không thích</string>
+    <string name="mobile_watch_share">Chia sẻ</string>
+    <string name="mobile_watch_save">Lưu</string>
+    <string name="mobile_watch_saved">Đã lưu</string>
+    <string name="mobile_watch_subscribe">Đăng ký</string>
+    <string name="mobile_watch_subscribed">Đã đăng ký</string>
+    <string name="mobile_watch_related">Tiếp theo</string>
+    <string name="mobile_watch_offline">Bạn đang ngoại tuyến</string>
+    <string name="mobile_watch_queue_from">Đang phát từ %1$s</string>
+    <string name="mobile_watch_queue_fallback">hàng đợi</string>
+    <string name="mobile_watch_queue_now_playing">Đang phát</string>
+    <string name="mobile_watch_description">Mô tả</string>
+    <string name="mobile_watch_share_subject">Xem video này</string>
+
+    <!-- Bình luận -->
+    <string name="mobile_comments_entry">Bình luận</string>
+    <string name="mobile_comments_title">Bình luận</string>
+    <string name="mobile_comments_replies_title">Phản hồi</string>
+    <string name="mobile_comments_none">Chưa có bình luận nào</string>
+    <string name="mobile_comments_load_error">Không thể tải bình luận.</string>
+    <string name="mobile_comments_replies_load_error">Không thể tải phản hồi.</string>
+    <string name="mobile_comments_sort_top">Hàng đầu</string>
+    <string name="mobile_comments_sort_top_hint">Nhiều lượt thích nhất trước</string>
+    <string name="mobile_comments_sort_newest">Mới nhất</string>
+    <string name="mobile_comments_sort_newest_hint">Có thể lẫn bình luận rác</string>
+    <string name="mobile_comments_sort_description">Sắp xếp bình luận: %1$s</string>
+    <string name="mobile_comments_close">Đóng bình luận</string>
+    <string name="mobile_comments_back">Quay lại bình luận</string>
+    <string name="mobile_comments_read_more">Xem thêm</string>
+    <string name="mobile_comments_show_less">Thu gọn</string>
+    <string name="mobile_comments_open_replies">Mở phản hồi</string>
+    <string name="mobile_comments_copy">Sao chép bình luận</string>
+    <string name="mobile_comments_copied">Đã sao chép bình luận</string>
+    <string name="mobile_comments_like">Thích bình luận</string>
+    <string name="mobile_comments_unlike">Bỏ thích</string>
+    <string name="mobile_comments_liked">Đã thích</string>
+    <string name="mobile_comments_sign_in_to_like">Đăng nhập để thích bình luận</string>
+    <string name="mobile_comments_add_hint">Thêm bình luận&#8230;</string>
+    <string name="mobile_comments_reply_hint">Thêm phản hồi&#8230;</string>
+    <string name="mobile_comments_reply">Phản hồi</string>
+    <string name="mobile_comments_post">Đăng</string>
+    <string name="mobile_comments_posted">Đã đăng bình luận</string>
+    <string name="mobile_comments_reply_posted">Đã đăng phản hồi</string>
+    <string name="mobile_comments_view_reply">Xem</string>
+    <string name="mobile_comments_post_failed">Không đăng được bình luận</string>
+    <string name="mobile_comments_post_failed_reason">Không đăng được: %1$s</string>
+    <string name="mobile_comments_try_again">Thử lại</string>
+    <string name="mobile_comments_sign_in_to_comment">Đăng nhập để bình luận</string>
+    <string name="mobile_comments_more">Hành động khác</string>
+    <string name="mobile_comments_delete">Xóa</string>
+    <string name="mobile_comments_delete_title">Xóa bình luận?</string>
+    <string name="mobile_comments_delete_reply_title">Xóa phản hồi?</string>
+    <string name="mobile_comments_delete_message">Bình luận sẽ bị xóa với mọi người.</string>
+    <string name="mobile_comments_delete_cancel">Hủy</string>
+    <string name="mobile_comments_deleted">Đã xóa bình luận</string>
+    <string name="mobile_comments_delete_failed">Không xóa được bình luận</string>
+    <plurals name="mobile_comments_replies">
+        <item quantity="one">%1$d phản hồi</item>
+        <item quantity="other">%1$d phản hồi</item>
+    </plurals>
+
+    <!-- Trò chuyện trực tiếp -->
+    <string name="mobile_live_chat_entry">Trò chuyện trực tiếp</string>
+    <string name="mobile_live_chat_title">Trò chuyện trực tiếp</string>
+    <string name="mobile_live_chat_empty">Đang chờ tin nhắn&#8230;</string>
+
+    <string name="mobile_sheet_close">Đóng</string>
+
+    <string name="mobile_dialog_back">Quay lại</string>
+    <string name="mobile_dialog_unavailable">Chưa có trên bản điện thoại.</string>
+    <string name="mobile_back">Quay lại</string>
+    <string name="mobile_search_hint">Tìm video</string>
+    <string name="mobile_search_button">Tìm kiếm</string>
+    <string name="mobile_search_voice">Tìm kiếm bằng giọng nói</string>
+    <string name="mobile_search_insert">Làm mờ dần tìm kiếm này</string>
+    <string name="mobile_search_clear">Xóa tìm kiếm</string>
+    <string name="mobile_search_no_results">Không có kết quả cho “%1$s”</string>
+    <string name="mobile_search_error">Không thể tải kết quả.</string>
+    <string name="mobile_channel_tab_videos">Video</string>
+    <string name="mobile_channel_tab_more">Thêm</string>
+
+    <!-- Thanh điều hướng -->
+    <string name="mobile_nav_you">Bạn</string>
+    <string name="mobile_you_explore">Khám phá</string>
+
+    <string name="mobile_no_browser">Không có ứng dụng nào mở được liên kết này</string>
+
+    <string name="mobile_add_device_title">Ghép nối thiết bị</string>
+    <string name="mobile_add_device_done">Xong</string>
+
+    <string name="mobile_quality_title">Chất lượng</string>
+    <string name="mobile_quality_auto">Tự động (đề xuất)</string>
+    <string name="mobile_audio_default">Mặc định</string>
+    <string name="mobile_audio_role_original">gốc</string>
+    <string name="mobile_audio_role_dubbed">thuyết minh</string>
+    <string name="mobile_audio_role_auto_dubbed">thuyết minh tự động</string>
+    <string name="mobile_audio_role_descriptive">mô tả âm thanh</string>
+    <string name="mobile_audio_track_toast">Âm thanh: %1$s</string>
+
+    <!-- Phụ đề -->
+    <string name="mobile_captions_off">Tắt phụ đề</string>
+    <string name="mobile_captions_empty">Video này không có phụ đề</string>
+    <string name="mobile_captions_style">Kiểu và cỡ phụ đề</string>
+    <string name="mobile_captions_on_toast">Đã bật phụ đề (%1$s)</string>
+    <string name="mobile_captions_off_toast">Đã tắt phụ đề</string>
+
+    <!-- Tốc độ -->
+    <string name="mobile_speed_normal">Thường</string>
+    <string name="mobile_speed_more">Tốc độ khác</string>
+    <string name="mobile_speed_toast">Tốc độ phát: %1$s</string>
+
+    <!-- Đăng nhập -->
+    <string name="mobile_signin_title">Đăng nhập</string>
+    <string name="mobile_signin_lead">Kết nối tài khoản Google để nhận đăng ký ký, danh sách phát và lịch sử xem của bạn.</string>
+    <string name="mobile_signin_step1_title">Chạm “Tiếp tục với Google”</string>
+    <string name="mobile_signin_step1_caption">Trang đăng nhập Google sẽ mở ngay tại đây.</string>
+    <string name="mobile_signin_step2_title">Chọn tài khoản và cho phép truy cập</string>
+    <string name="mobile_signin_step2_caption">Trang có thể nhắc đến TV hoặc thiết bị khác — điều đó bình thường: EMBE đăng nhập y như một chiếc TV, nên mật khẩu của bạn không bao giờ đi qua ứng dụng.</string>
+    <string name="mobile_signin_step3_title">Quay lại EMBE</string>
+    <string name="mobile_signin_step3_caption">Đăng nhập tự hoàn tất — không cần làm gì thêm.</string>
+    <string name="mobile_signin_code_label">Google sẽ hiện mã này — kiểm tra cho khớp nhé:</string>
+    <string name="mobile_signin_copy_hint">Chạm vào mã để sao chép</string>
+    <string name="mobile_signin_code_copied">Đã sao chép mã</string>
+    <string name="mobile_signin_open_button">Tiếp tục với Google</string>
+    <string name="mobile_signin_manual_hint">Nút không chạy? Mở địa chỉ này trong trình duyệt bất kỳ rồi nhập mã:</string>
+    <string name="mobile_signin_notification">Đang đăng nhập bằng Google&#8230;</string>
+    <string name="mobile_signin_waiting_title">Đang chờ Google&#8230;</string>
+    <string name="mobile_signin_waiting_caption">Hoàn tất trên trang Google: chọn tài khoản và cho phép truy cập. Bạn sẽ tự động được đăng nhập tại đây.</string>
+    <string name="mobile_signin_reopen_button">Mở lại trang đăng nhập</string>
+    <string name="mobile_signin_success">Đã đăng nhập!</string>
+    <string name="mobile_signin_error">Không hoàn tất đăng nhập. Kiểm tra kết nối rồi thử lại — bạn sẽ nhận mã mới.</string>
+    <string name="mobile_signin_retry_button">Thử lại</string>
+
+    <!-- Tài khoản -->
+    <string name="mobile_accounts_title">Tài khoản</string>
+    <string name="mobile_accounts_signed_out">Dùng mà không cần tài khoản</string>
+    <string name="mobile_accounts_sign_out">Đăng xuất</string>
+    <string name="mobile_accounts_sign_out_title">Đăng xuất?</string>
+    <string name="mobile_accounts_sign_out_confirm">%1$s sẽ bị gỡ khỏi thiết bị này. Bạn có thể đăng nhập lại bất cứ lúc nào.</string>
+
+    <!-- Màn hình trống -->
+    <string name="mobile_empty_signin_section">Đăng nhập để xem %1$s của bạn</string>
+    <string name="mobile_empty_signin_generic">Đăng nhập để xem nội dung này</string>
+    <string name="mobile_empty_signin_subscriptions">Đăng nhập để xem mục đăng ký của bạn</string>
+    <string name="mobile_empty_signin_channels">Đăng nhập để xem các kênh bạn theo dõi</string>
+    <string name="mobile_empty_signin_playlists">Đăng nhập để xem danh sách phát của bạn</string>
+    <string name="mobile_empty_signin_my_videos">Đăng nhập để xem video của bạn</string>
+    <string name="mobile_empty_signin_history">Đăng nhập để xem lịch sử xem của bạn</string>
+    <string name="mobile_empty_signin_notifications">Đăng nhập để xem thông báo của bạn</string>
+    <string name="action_signin">Đăng nhập</string>
+    <string name="mobile_empty_generic">Chưa có gì để hiển thị tại đây</string>
+    <string name="mobile_empty_subscriptions">Video từ các kênh bạn đăng ký sẽ hiện ở đây</string>
+    <string name="mobile_empty_no_connection">Mất kết nối. Kiểm tra mạng rồi thử lại.</string>
+    <string name="mobile_page_load_error">Không thể tải trang này.</string>
+    <string name="mobile_load_more_error">Không thể tải thêm.</string>
+    <string name="mobile_refresh_error">Không thể làm mới.</string>
+
+    <!-- Mini player -->
+    <string name="mobile_mini_play_pause">Phát hoặc tạm dừng</string>
+    <string name="mobile_mini_expand">Mở rộng trình phát</string>
+    <string name="pin_playlist">Ghim danh sách phát vào Bạn</string>
+    <string name="pin_channel">Ghim kênh vào Bạn</string>
+    <string name="pinned_to_sidebar">Đã ghim vào Bạn</string>
+    <string name="unpin_from_sidebar">Bỏ ghim khỏi Bạn</string>
+    <string name="unpinned_from_sidebar">Đã bỏ ghim khỏi Bạn</string>
+    <string name="subscribe_to_channel">Đăng ký</string>
+    <string name="unsubscribe_from_channel">Bỏ đăng ký</string>
+    <string name="subscribe_unsubscribe_from_channel">Đăng ký hoặc bỏ đăng ký</string>
+    <string name="share_link">Chia sẻ</string>
+    <string name="mobile_you_pinned">Đã ghim</string>
+    <string name="pin_unpin_from_sidebar">Ghim vào Bạn</string>
+    <string name="mobile_settings_experimental">Thử nghiệm</string>
+    <string name="mobile_settings_gestures">Cử chỉ</string>
+    <string name="mobile_settings_gesture_levels">Vuốt để đổi độ sáng và âm lượng</string>
+    <string name="mobile_settings_gesture_levels_summary">Lên và xuống ở bên trái hoặc phải video toàn màn hình</string>
+    <string name="mobile_settings_gesture_seek">Vuốt để tua</string>
+    <string name="mobile_settings_gesture_seek_summary">Ngang qua trên video</string>
+    <string name="subscribed_to_channel">Đã đăng ký</string>
+    <string name="unsubscribed_from_channel">Đã bỏ đăng ký</string>
+    <string name="mobile_player_settings">Cài đặt</string>
+    <string name="mobile_more_options_for">Tuỳ chọn khác cho %1$s</string>
+    <string name="mobile_card_go_to_channel">Đến kênh %1$s</string>
+    <string name="mobile_comment_likes">%1$s lượt thích</string>
+    <string name="mobile_mini_close">Đóng trình phát</string>
+
+    <string name="mobile_first_run_setup">Thiết lập một lần — đang chuẩn bị YouTube&#8230;</string>
+
+    <!-- Chiếu TV -->
+    <string name="mobile_cast_button">Chiếu lên TV</string>
+    <string name="mobile_cast_picker_title">Chiếu tới</string>
+    <string name="mobile_cast_searching">Đang tìm thiết bị&#8230;</string>
+    <string name="mobile_cast_empty">Không thấy thiết bị nào trên mạng Wi-Fi này</string>
+    <string name="mobile_cast_subtitle_no_ads">Chất lượng do điện thoại điều khiển</string>
+    <string name="mobile_cast_subtitle_youtube_app">YouTube hoặc SmartTube trên TV</string>
+    <string name="mobile_cast_chooser_title">Chiếu tới %1$s</string>
+    <string name="mobile_cast_option_direct_title">Chiếu trực tiếp</string>
+    <string name="mobile_cast_option_direct_subtitle">Chất lượng do điện thoại điều khiển · không có phụ đề</string>
+    <string name="mobile_cast_option_app_title">Phát qua ứng dụng TV</string>
+    <string name="mobile_cast_option_app_subtitle">Cần cho live và phụ đề · chất lượng điều khiển bằng remote TV</string>
+    <string name="mobile_cast_connecting_youtube_app">Đang kết nối ứng dụng YouTube trên TV&#8230;</string>
+    <string name="mobile_cast_direct_live_unsupported">Livestream cần YouTube hoặc SmartTube trên TV</string>
+    <string name="mobile_cast_direct_incompatible">Video này không chiếu trực tiếp được (TV không phát được định dạng nào của video)</string>
+    <string name="mobile_cast_direct_load_failed">Không chuẩn bị được video để chiếu trực tiếp</string>
+    <string name="mobile_cast_direct_no_wifi">Chiếu trực tiếp cần điện thoại và TV cùng một Wi-Fi</string>
+    <string name="mobile_cast_link_code">Liên kết bằng mã TV</string>
+    <string name="mobile_cast_link_code_subtitle">Hoạt động với YouTube và SmartTube</string>
+    <string name="mobile_cast_code_hint">Mã 12 chữ số</string>
+    <string name="mobile_cast_code_title">Liên kết TV</string>
+    <string name="mobile_cast_code_app_label">Ứng dụng TV</string>
+    <string name="mobile_cast_code_choose_app">Chọn ứng dụng đang mở trên TV của bạn.</string>
+    <string name="mobile_cast_code_open_smarttube">Trong SmartTube trên TV, mở:</string>
+    <string name="mobile_cast_code_open_youtube">Trong YouTube trên TV, mở:</string>
+    <string name="mobile_cast_code_find">Tìm mã trong một trong hai ứng dụng TV:</string>
+    <string name="mobile_cast_code_youtube_path">Cài đặt → Liên kết với mã TV</string>
+    <string name="mobile_cast_code_smarttube_path">Cài đặt → Điều khiển từ xa</string>
+    <string name="mobile_cast_code_helper">Dấu gạch và khoảng trắng đều được</string>
+    <string name="mobile_cast_code_smarttube_benefit">Mẹo: với SmartTube, bạn chỉnh được chất lượng và phụ đề ngay trên TV.</string>
+    <string name="mobile_cast_code_positive">Liên kết</string>
+    <string name="mobile_cast_code_invalid">Mã cần đủ 12 chữ số</string>
+    <string name="mobile_cast_pairing">Đang liên kết với TV&#8230;</string>
+    <string name="mobile_cast_pair_failed">Không liên kết được mã đó. Kiểm tra rồi thử lại.</string>
+    <string name="mobile_cast_connecting">Đang kết nối tới %1$s&#8230;</string>
+    <string name="mobile_cast_launch_failed">Không gọi được ứng dụng YouTube trên TV. Hãy thử “Liên kết bằng mã TV”.</string>
+    <string name="mobile_cast_unavailable">Tính năng chiếu chưa có trong bản build này</string>
+    <string name="mobile_cast_playing_on">Đang phát trên %1$s</string>
+    <string name="mobile_cast_disconnect">Ngắt kết nối</string>
+    <string name="mobile_cast_channel_name">Đang chiếu</string>
+    <string name="mobile_cast_channel_desc">Điều khiển phiên chiếu lên TV</string>
+    <string name="mobile_cast_fallback_switching">Đang thử YouTube trên TV&#8230;</string>
+    <string name="mobile_cast_trying_smarttube">Đang thử SmartTube trên TV&#8230;</string>
+    <string name="mobile_cast_trying_direct">Đang thử chiếu trực tiếp&#8230;</string>
+    <string name="mobile_cast_trying_saved">Đang thử ứng dụng TV đã lưu&#8230;</string>
+    <string name="mobile_cast_checking_ad_free">Đang kiểm tra TV&#8230;</string>
+    <string name="mobile_cast_smarttube_title">SmartTube</string>
+    <string name="mobile_cast_smarttube_subtitle">SmartTube · điện thoại có thể rời đi</string>
+    <string name="mobile_cast_youtube_title">YouTube</string>
+    <string name="mobile_cast_youtube_subtitle">YouTube · dự phòng</string>
+    <string name="mobile_cast_unknown_title">Ứng dụng TV đã lưu</string>
+    <string name="mobile_cast_unknown_subtitle">Chưa nhận diện ứng dụng TV · chạm ⋮ để chọn</string>
+    <string name="mobile_cast_identify_app">Mã này từ ứng dụng TV nào?</string>
+    <string name="mobile_cast_onboarding_title">TV có SmartTube?</string>
+    <string name="mobile_cast_onboarding_body">Ghép nối một lần, video bạn chiếu sẽ mở trong SmartTube.</string>
+    <string name="mobile_cast_pair_smarttube">Ghép nối SmartTube</string>
+    <string name="mobile_cast_receiver_no_playback">Ứng dụng TV đã không bắt đầu phát</string>
+    <string name="mobile_cast_switching_tv_app">Đang mở điều khiển YouTube trên TV&#8230;</string>
+    <string name="mobile_cast_choose_method">Chọn cách chiếu</string>
+    <string name="mobile_cast_more_options">Tuỳ chọn phát trên TV</string>
+    <string name="mobile_cast_controls_title">Tuỳ chọn phát trên TV</string>
+    <string name="mobile_cast_direct_summary">Chiếu trực tiếp · chất lượng từ điện thoại này · phụ đề cần ứng dụng TV</string>
+    <string name="mobile_cast_app_summary">Ứng dụng TV · phụ đề từ điện thoại này · chất lượng từ remote TV</string>
+    <string name="mobile_cast_quality_auto_1080">Tự động (tối đa 1080p)</string>
+    <string name="mobile_cast_quality_cap">Tối đa %1$dp</string>
+    <string name="mobile_cast_quality_tv_remote">Dùng remote TV</string>
+    <string name="mobile_cast_subtitles_need_tv_app">Chuyển sang ứng dụng TV</string>
+    <string name="mobile_cast_quality_receiver_help">Chọn chất lượng trong cài đặt trình phát trên TV.</string>
+    <string name="mobile_cast_subtitles_sent">Đã gửi lựa chọn phụ đề lên TV</string>
+    <string name="mobile_cast_subtitles_failed">Không đổi được phụ đề trên thiết bị nhận này</string>
+    <string name="mobile_cast_switch_subtitles_title">Dùng ứng dụng TV cho phụ đề?</string>
+    <string name="mobile_cast_switch_subtitles_message">Ứng dụng TV hỗ trợ phụ đề và chất lượng do remote TV điều khiển. Tôi sẽ thử SmartTube đã ghép nối trước, rồi đến YouTube.</string>
+    <string name="mobile_cast_switch_subtitles_positive">Chuyển</string>
+    <string name="mobile_cast_tv_volume_label">Âm lượng TV</string>
+
+    <!-- Đánh giá / tải video -->
+    <string name="mobile_sign_in_to_rate">Đăng nhập để thích hoặc không thích video</string>
+    <string name="mobile_subscribed_to">Đã đăng ký %1$s</string>
+    <string name="mobile_unsubscribed_from">Đã bỏ đăng ký %1$s</string>
+    <string name="mobile_subscribed">Đã đăng ký</string>
+    <string name="mobile_unsubscribed">Đã bỏ đăng ký</string>
+    <string name="mobile_undo">Hoàn tác</string>
+    <string name="mobile_liked">Đã thêm vào Video đã thích</string>
+    <string name="mobile_like_removed">Đã xóa khỏi Video đã thích</string>
+    <string name="mobile_disliked">Bạn đã đánh giá không thích video này</string>
+    <string name="mobile_dislike_removed">Đã bỏ đánh giá không thích</string>
+    <string name="mobile_rate_not_ready">Video này vẫn đang tải. Đợi chút rồi thử lại nhé.</string>
+    <string name="mobile_rating_not_saved">Không lưu được đánh giá. Kiểm tra kết nối rồi thử lại.</string>
+    <string name="mobile_download_started">Đã bắt đầu tải</string>
+    <string name="mobile_download_started_size">Đã bắt đầu tải • %1$s</string>
+    <string name="mobile_download_done">Đã tải</string>
+    <string name="mobile_download_done_size">Đã tải • %1$s</string>
+    <string name="mobile_download_already_here">Đã tải trước đó</string>
+    <string name="mobile_download_view">Xem</string>
+    <string name="mobile_download_preparing">Đang chuẩn bị tải&#8230;</string>
+    <string name="mobile_download_unavailable">Video này không tải được</string>
+    <string name="mobile_download_unavailable_live">Livestream không tải được</string>
+    <string name="mobile_download_audio_only">Chỉ âm thanh</string>
+    <string name="mobile_download_already">đã tải rồi</string>
+    <string name="mobile_download_state_queued">Đang chờ tải</string>
+    <string name="mobile_download_state_downloading">Đang tải · %1$d%% · %2$s / %3$s</string>
+    <string name="mobile_download_state_downloading_bytes">Đang tải · %1$s</string>
+    <string name="mobile_download_state_processing">Đang hoàn tất&#8230;</string>
+    <string name="mobile_download_error_generic">Tải thất bại. Chạm để thử lại.</string>
+    <string name="mobile_download_error_link">Liên kết tải đã hết hạn. Chạm để thử lại.</string>
+    <string name="mobile_download_done_title">Tải xong</string>
+    <string name="mobile_download_play">Phát</string>
+    <string name="mobile_download_retry">Tải lại</string>
+    <string name="mobile_download_cancel">Hủy tải</string>
+    <string name="mobile_download_delete">Xóa bản tải</string>
+    <string name="mobile_download_file_missing">Tệp đã tải không còn trên thiết bị này</string>
+    <string name="mobile_download_pill_downloaded">Đã tải</string>
+    <string name="mobile_downloads_empty">Video bạn tải sẽ hiện ở đây.\nDùng nút Tải trong menu của video hoặc trên trang xem.</string>
+    <string name="mobile_download_badge_queued">Đang chờ</string>
+    <string name="mobile_download_badge_downloading">Đang tải</string>
+    <string name="mobile_download_badge_failed">Lỗi</string>
+    <string name="mobile_download_channel_name">Tải video</string>
+    <string name="mobile_download_channel_desc">Tiến trình tải video</string>
+
+    <!-- Cập nhật ứng dụng -->
+    <string name="mobile_update_checking">Đang kiểm tra cập nhật&#8230;</string>
+    <string name="mobile_update_up_to_date">EMBE đã là bản mới nhất</string>
+    <string name="mobile_update_version">Phiên bản %1$s</string>
+    <string name="mobile_update_check_failed_title">Không kiểm tra được cập nhật</string>
+    <string name="mobile_update_check_failed_body">Kiểm tra kết nối rồi thử lại.</string>
+    <string name="mobile_update_available_title">Có bản cập nhật</string>
+    <string name="mobile_update_app_version">EMBE %1$s</string>
+    <string name="mobile_update_app_version_size">EMBE %1$s · %2$s</string>
+    <string name="mobile_update_metered">Bạn đang dùng dữ liệu di động.</string>
+    <string name="mobile_update_whats_new_in">Có gì mới trong %1$s</string>
+    <string name="mobile_update_release_notes">Ghi chú phát hành đầy đủ</string>
+    <string name="mobile_update_later">Để sau</string>
+    <string name="mobile_update_update">Cập nhật</string>
+    <string name="mobile_update_downloading_title">Đang tải bản cập nhật</string>
+    <string name="mobile_update_progress">%1$s / %2$s</string>
+    <string name="mobile_update_cancel">Hủy</string>
+    <string name="mobile_update_download_failed_title">Tải chưa hoàn tất</string>
+    <string name="mobile_update_download_failed_body">Thử lại, hoặc lấy EMBE %1$s trên GitHub.</string>
+    <string name="mobile_update_install_failed_title">Không mở được trình cài</string>
+    <string name="mobile_update_github">Mở GitHub</string>
+    <string name="mobile_update_try_again">Thử lại</string>
+    <string name="mobile_update_ready_title">Sẵn sàng cài đặt</string>
+    <string name="mobile_update_install">Cài đặt</string>
+    <string name="mobile_update_permission_title">Cho phép EMBE cài bản cập nhật</string>
+    <string name="mobile_update_permission_body">Android chỉ hỏi một lần. Ở màn hình kế, bật “Cho phép từ nguồn này” rồi quay lại: bản cập nhật sẽ cài ngay.</string>
+    <string name="mobile_update_open_settings">Mở cài đặt</string>
+    <string name="mobile_update_not_now">Không phải bây giờ</string>
+    <string name="mobile_update_done">Xong</string>
+    <string name="mobile_update_whats_new">Có gì mới</string>
+    <string name="mobile_update_updated">Đã cập nhật lên EMBE %1$s</string>
+    <string name="mobile_update_downloaded">Đã tải bản cập nhật</string>
+    <string name="mobile_update_row_available">Có bản cập nhật</string>
+    <string name="mobile_update_row_downloading">Đang tải bản cập nhật</string>
+    <string name="mobile_update_row_downloading_percent">EMBE %1$s · %2$d%%</string>
+    <string name="mobile_update_row_ready">Bản cập nhật sẵn sàng cài đặt</string>
+    <string name="mobile_update_channel_name">Cập nhật ứng dụng</string>
+    <string name="mobile_update_channel_desc">Đang tải bản cập nhật EMBE</string>
+
+    <!-- Giao diện -->
+    <string name="mobile_theme">Giao diện</string>
+    <string name="mobile_theme_system">Theo hệ thống</string>
+    <string name="mobile_theme_light">Sáng</string>
+    <string name="mobile_theme_dark">Tối</string>
+    <string name="mobile_theme_pure_black">Đen thuần</string>
+    <string name="mobile_theme_pure_black_summary">Dùng đen thay vì xám tối khi app ở chế độ tối. Tiết kiệm pin trên màn hình OLED</string>
+
+    <!-- Giới thiệu -->
+    <string name="mobile_about_star">Thêm sao EMBE trên GitHub</string>
+    <string name="mobile_about_star_desc">Miễn phí và mã nguồn mở. Một sao giúp nhiều người tìm thấy nó hơn</string>
+    <string name="mobile_about_share">Chia sẻ EMBE</string>
+    <string name="mobile_about_share_desc">Gửi liên kết cho người có thể thích nó</string>
+    <string name="mobile_about_share_text">EMBE — trình phát YouTube cho điện thoại, xây trên SmartTube: %1$s</string>
+    <string name="sabr_vod_option">Ưu tiên SABR kể cả khi liên kết hoạt động (thử nghiệm; VOD tiếp theo)</string>
+    <string name="sabr_vod_stopped">Phát SABR thử nghiệm đã dừng. Chạm phát để thử lại, hoặc tắt SABR trong Cài đặt.</string>
 </resources>

@@ -51,7 +51,7 @@ public class CastPickerOnboardingTest {
                 .edit().clear().commit();
         RxJavaPlugins.setIoSchedulerHandler(ignored -> Schedulers.trampoline());
         activity = Robolectric.buildActivity(Activity.class).setup().get();
-        activity.setTheme(R.style.Theme_NewTube);
+        activity.setTheme(R.style.Theme_EMBE);
         manager = new FakeManager(activity);
     }
 

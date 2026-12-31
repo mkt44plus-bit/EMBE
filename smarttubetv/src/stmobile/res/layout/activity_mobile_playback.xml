@@ -38,7 +38,7 @@
 
         <!-- Video area: 16:9 in portrait (set in code), match_parent in landscape.
              PinchZoomLayout adds the YouTube pinch gesture (fill <-> original) over all of it.
-             NEWTUBE(theme): the player stays dark in both themes - PlayerChrome gives everything
+             EMBE(theme): the player stays dark in both themes - PlayerChrome gives everything
              in here the dark theme's ripples and control colours, and the glyphs that are shared
              with the (themed) pages are tinted mobile_player_on_video. -->
         <com.newtube.mobile.ui.playback.PinchZoomLayout
@@ -47,7 +47,7 @@
             android:layout_height="0dp"
             android:background="@android:color/black"
             android:clipChildren="false"
-            android:theme="@style/ThemeOverlay.NewTube.PlayerChrome"
+            android:theme="@style/ThemeOverlay.EMBE.PlayerChrome"
             tools:ignore="Suspicious0dp">
 
             <!-- surface_type=none: the video renders on a code-managed TextureView with a
@@ -236,7 +236,7 @@
 
                 </LinearLayout>
 
-                <!-- NEWTUBE(seek bar): the bottom row sits on the seek bar (PlayerTimeBar, outside this
+                <!-- EMBE(seek bar): the bottom row sits on the seek bar (PlayerTimeBar, outside this
                      overlay, so that it can stay on the video's edge as a line while the controls
                      are hidden): the time, the current chapter (YouTube's "· Title >"; tap = the
                      Chapters list; gone without chapters) and fullscreen. Its bottom margin clears
@@ -334,7 +334,7 @@
 
             </FrameLayout>
 
-            <!-- NEWTUBE(seek bar): the seek bar, YouTube-style - outside the controls overlay so that
+            <!-- EMBE(seek bar): the seek bar, YouTube-style - outside the controls overlay so that
                  in portrait it stays on the video's bottom edge as a thin progress line while the
                  controls are hidden. Its dot hangs over the watch page below the video, which is
                  why this box and mobile_watch_root draw their children unclipped (WatchRootLayout
@@ -365,7 +365,7 @@
                 android:visibility="gone"
                 tools:text="Release to cancel" />
 
-            <!-- NEWTUBE(gestures): brightness or volume while a swipe on the side of the fullscreen
+            <!-- EMBE(gestures): brightness or volume while a swipe on the side of the fullscreen
                  video sets it (SwipeLevels), in the top pill's place - the finger is on the side. -->
             <LinearLayout
                 android:id="@+id/mobile_player_level_pill"
@@ -624,7 +624,7 @@
         </com.newtube.mobile.ui.playback.PinchZoomLayout>
 
         <!-- Everything under the video: the watch content, and the comments panel that slides
-             up over it (mobile_comments_panel, NEWTUBE(comments-panel)). -->
+             up over it (mobile_comments_panel, EMBE(comments-panel)). -->
         <FrameLayout
             android:id="@+id/mobile_watch_area"
             android:layout_width="match_parent"
@@ -711,7 +711,7 @@
                 <!-- Actions row: segmented Like|Dislike pill (YouTube-style) + Share + Save.
                      Scrolls horizontally like YouTube's, so a fourth pill (or a wide count) can't
                      push an action off a narrow screen. -->
-                <!-- NEWTUBE(touch): no top margin - the meta row above (48dp tall now) and the pills'
+                <!-- EMBE(touch): no top margin - the meta row above (48dp tall now) and the pills'
                      own 6dp inset hold the old spacing. -->
                 <HorizontalScrollView
                     android:layout_width="match_parent"
@@ -1016,7 +1016,7 @@
                         android:textColor="@color/mobile_color_on_surface"
                         android:textSize="14sp" />
 
-                    <!-- NEWTUBE(comments-panel): the total from the same /next ("1.8K"). -->
+                    <!-- EMBE(comments-panel): the total from the same /next ("1.8K"). -->
                     <TextView
                         android:id="@+id/mobile_watch_comments_count"
                         android:layout_width="0dp"

@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chung -->
+    <string name="mobile_settings_restart_needed">Khởi động lại EMBE để áp dụng thay đổi này</string>
+    <string name="mobile_settings_restart">Khởi động lại</string>
+    <string name="mobile_settings_off">Tắt</string>
+    <string name="mobile_settings_more">Thêm</string>
+    <string name="mobile_settings_default_value">%1$s (mặc định)</string>
+    <string name="mobile_settings_clear">Xóa</string>
+    <string name="mobile_settings_cleared">Đã xóa</string>
+    <string name="mobile_settings_unavailable">Không có trên điện thoại này</string>
+    <plurals name="mobile_settings_minutes">
+        <item quantity="one">%d phút</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="mobile_settings_hours">
+        <item quantity="one">%d giờ</item>
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <string name="mobile_settings_hours_minutes">%1$d giờ %2$d phút</string>
+
+    <!-- Cấp cao nhất -->
+    <string name="mobile_settings_account">Tài khoản</string>
+    <string name="mobile_settings_account_signed_out">Chưa đăng nhập · Đăng nhập để xem mục đăng ký của bạn</string>
+    <string name="mobile_settings_account_switch">Chuyển hoặc quản lý tài khoản</string>
+    <string name="mobile_settings_group_app">Ứng dụng</string>
+    <string name="mobile_settings_group_video">Video và âm thanh</string>
+    <string name="mobile_settings_group_other">Khác</string>
+    <string name="mobile_settings_general">Chung</string>
+    <string name="mobile_settings_general_summary">Giao diện, ngôn ngữ, màn hình khởi đầu</string>
+    <string name="mobile_settings_general_summary_value">Giao diện %1$s, ngôn ngữ, màn hình khởi đầu</string>
+    <string name="mobile_settings_theme_system_short">Hệ thống</string>
+    <string name="mobile_settings_theme_light_short">Sáng</string>
+    <string name="mobile_settings_theme_dark_short">Tối</string>
+    <string name="mobile_settings_feeds">Thẻ và bảng tin</string>
+    <string name="mobile_settings_feeds_summary">Thẻ, video bị ẩn, menu video</string>
+    <string name="mobile_settings_privacy">Lịch sử và quyền riêng tư</string>
+    <string name="mobile_settings_privacy_summary">Lịch sử xem và tìm kiếm</string>
+    <string name="mobile_settings_playback">Phát</string>
+    <string name="mobile_settings_playback_summary">Tự phát, phát trong nền, tốc độ</string>
+    <string name="mobile_settings_quality">Chất lượng video</string>
+    <string name="mobile_settings_captions">Phụ đề</string>
+    <string name="mobile_settings_captions_summary">Kiểu, cỡ và vị trí</string>
+    <string name="mobile_settings_sponsorblock_on">Bật · bỏ qua quảng cáo và intro</string>
+    <string name="mobile_settings_dearrow_both">Tiêu đề và ảnh đại diện đẹp hơn</string>
+    <string name="mobile_settings_dearrow_titles_only">Tiêu đề đẹp hơn</string>
+    <string name="mobile_settings_dearrow_thumbnails_only">Ảnh đại diện đẹp hơn</string>
+    <string name="mobile_settings_backup">Sao lưu và khôi phục</string>
+    <string name="mobile_settings_backup_summary">Lưu cài đặt của bạn ra tệp</string>
+    <string name="mobile_settings_advanced">Nâng cao</string>
+    <string name="mobile_settings_advanced_summary">Phát trực tuyến, mạng và các bản vá lỗi</string>
+    <string name="mobile_settings_about">Giới thiệu</string>
+
+    <!-- Chung -->
+    <string name="mobile_settings_language">Ngôn ngữ</string>
+    <string name="mobile_settings_country">Vị trí</string>
+    <string name="mobile_settings_start_screen">Màn hình khởi đầu</string>
+    <string name="mobile_settings_interface_size">Cỡ giao diện</string>
+    <string name="mobile_settings_voice_search">Tìm kiếm bằng giọng nói ngay</string>
+    <string name="mobile_settings_voice_search_summary">Mở Tìm kiếm là bắt đầu nghe</string>
+    <string name="mobile_settings_24_hour">Dùng giờ 24 tiếng</string>
+    <string name="mobile_settings_24_hour_summary">Cho giờ bắt đầu của chương trình công chiếu và livestream</string>
+
+    <!-- Thẻ và bảng tin -->
+    <string name="mobile_settings_tabs">Thẻ</string>
+    <string name="mobile_settings_tabs_summary">Chọn gì hiện trên thanh dưới và trong mục Bạn</string>
+    <string name="mobile_settings_tabs_bottom_bar">Thanh dưới</string>
+    <string name="mobile_settings_tabs_you">Bạn</string>
+    <string name="mobile_settings_tabs_note">Bạn cũng có thể giữ một thẻ hoặc hàng trong Bạn để di chuyển, đổi tên hoặc ẩn nó.</string>
+    <string name="mobile_settings_hidden">Video bị ẩn</string>
+    <string name="mobile_settings_hidden_none">Không ẩn gì cả</string>
+    <plurals name="mobile_settings_hidden_count">
+        <item quantity="one">Đã ẩn %d loại video</item>
+        <item quantity="other">Đã ẩn %d loại video</item>
+    </plurals>
+    <string name="mobile_settings_hidden_watched">Video đã xem</string>
+    <string name="mobile_settings_hidden_watched_home">Ẩn video đã xem ở Trang chủ</string>
+    <string name="mobile_settings_hidden_watched_subscriptions">Ẩn video đã xem trong Đăng ký</string>
+    <string name="mobile_settings_hidden_watched_later">Gỡ video đã xem khỏi Xem sau</string>
+    <string name="mobile_settings_hidden_watched_later_summary">Gỡ video khỏi danh sách Xem sau khi bạn xem xong</string>
+    <string name="mobile_settings_hidden_watched_note">Dùng lịch sử xem YouTube, nên cần bạn đăng nhập.</string>
+    <string name="mobile_settings_hidden_upcoming">Chương trình sắp diễn ra và sắp phát</string>
+    <string name="mobile_settings_hidden_upcoming_home">Ẩn ở Trang chủ</string>
+    <string name="mobile_settings_hidden_upcoming_subscriptions">Ẩn trong Đăng ký</string>
+    <string name="mobile_settings_hidden_upcoming_channels">Ẩn trên trang kênh</string>
+    <string name="mobile_settings_hidden_live">Livestream</string>
+    <string name="mobile_settings_hidden_live_subscriptions">Ẩn livestream trong Đăng ký</string>
+    <string name="mobile_settings_video_menu">Menu video</string>
+    <string name="mobile_settings_video_menu_summary">Chọn menu ⋮ có những gì</string>
+    <string name="mobile_settings_video_menu_note">Menu ⋮ trên video có gì, và menu khi giữ một thẻ. Mục chỉ hiện ở nơi áp dụng được.</string>
+    <string name="mobile_settings_menu_play">Phát</string>
+    <string name="mobile_settings_menu_queue_add">Thêm vào hàng đợi</string>
+    <string name="mobile_settings_menu_save">Lưu</string>
+    <string name="mobile_settings_menu_recent_playlist">Lưu vào danh sách phát dùng gần nhất</string>
+    <string name="mobile_settings_menu_save_playlist">Lưu hoặc gỡ danh sách phát</string>
+    <string name="mobile_settings_menu_channel">Kênh và đề xuất</string>
+    <string name="mobile_settings_menu_hide_subscriptions">Ẩn khỏi Đăng ký</string>
+    <string name="mobile_settings_menu_share">Chia sẻ và chi tiết</string>
+    <string name="mobile_settings_menu_playlists">Danh sách phát</string>
+    <string name="mobile_settings_menu_tabs">Menu thẻ</string>
+    <string name="mobile_settings_menu_move_section">Lên và xuống</string>
+    <string name="mobile_settings_menu_usual_order">Thứ tự thông thường</string>
+    <string name="mobile_settings_menu_usual_order_summary">Đưa các mục menu về vị trí quen thuộc</string>
+    <string name="mobile_settings_menu_usual_order_done">Đã khôi phục thứ tự menu</string>
+    <string name="mobile_settings_thumbnails">Ảnh đại diện</string>
+    <string name="mobile_settings_thumbnails_default">Ảnh đại diện của người đăng</string>
+    <string name="mobile_settings_thumbnails_start">Một khung hình ở đầu video</string>
+    <string name="mobile_settings_thumbnails_middle">Một khung hình ở giữa video</string>
+    <string name="mobile_settings_thumbnails_end">Một khung hình ở cuối video</string>
+    <string name="mobile_settings_original_titles">Tiêu đề gốc</string>
+    <string name="mobile_settings_original_titles_summary">Hiện tiêu đề theo ngôn ngữ gốc thay vì bản dịch của YouTube</string>
+    <string name="mobile_settings_channels_order">Thứ tự Kênh trong Bạn</string>
+    <string name="mobile_settings_channels_order_recent">Xem gần đây trước</string>
+    <string name="mobile_settings_channels_order_name">A đến Z</string>
+    <string name="mobile_settings_channels_order_new">Video mới trước</string>
+    <string name="mobile_settings_pinned_channels">Kênh đã ghim hiện</string>
+    <string name="mobile_settings_pinned_channels_all">Trang chủ của kênh</string>
+    <string name="mobile_settings_pinned_channels_uploads">Chỉ video của kênh</string>
+    <string name="mobile_settings_playlists_style">Danh sách phát trong Bạn</string>
+    <string name="mobile_settings_playlists_style_grid">Từng danh sách phát</string>
+    <string name="mobile_settings_playlists_style_rows">Toàn bộ video, lần lượt từng cái</string>
+
+    <!-- Lịch sử và quyền riêng tư -->
+    <string name="mobile_settings_watch_history">Lịch sử xem</string>
+    <string name="mobile_settings_watch_history_auto">Theo cài đặt YouTube của tôi</string>
+    <string name="mobile_settings_watch_history_auto_desc">Được lưu nếu tài khoản YouTube của bạn có giữ lịch sử</string>
+    <string name="mobile_settings_watch_history_on">Luôn lưu</string>
+    <string name="mobile_settings_watch_history_on_desc">Bật lại lịch sử xem YouTube mỗi lần mở EMBE</string>
+    <string name="mobile_settings_watch_history_off">Không lưu</string>
+    <string name="mobile_settings_watch_history_off_desc">EMBE ngừng báo cho YouTube biết bạn xem gì</string>
+    <string name="mobile_settings_clear_watch_history">Xóa lịch sử xem</string>
+    <string name="mobile_settings_clear_watch_history_summary">Xóa các video đã xem khỏi lịch sử YouTube của bạn</string>
+    <string name="mobile_settings_clear_watch_history_confirm">Xóa lịch sử xem?</string>
+    <string name="mobile_settings_clear_watch_history_body">Mọi video trong lịch sử xem YouTube của bạn sẽ bị xóa. Không thể hoàn tác.</string>
+    <string name="mobile_settings_search_history_off">Không giữ lịch sử tìm kiếm</string>
+    <string name="mobile_settings_search_history_off_summary">Từ khóa đã tìm không được giữ hay gợi ý lại</string>
+    <string name="mobile_settings_clear_search_history">Xóa lịch sử tìm kiếm</string>
+    <string name="mobile_settings_clear_search_history_summary">Xóa các từ khóa đã lưu trên điện thoại này</string>
+    <string name="mobile_settings_clear_search_history_confirm">Xóa lịch sử tìm kiếm?</string>
+    <string name="mobile_settings_clear_search_history_body">Các từ khóa EMBE đã lưu trên máy này sẽ bị xóa. Không thể hoàn tác.</string>
+
+    <!-- Sao lưu -->
+    <string name="mobile_settings_backup_now">Sao lưu ngay</string>
+    <string name="mobile_settings_backup_now_summary">Lưu cài đặt của bạn vào %1$s</string>
+    <string name="mobile_settings_backup_done">Đã lưu bản sao lưu</string>
+    <string name="mobile_settings_restore">Khôi phục</string>
+    <string name="mobile_settings_restore_summary">Từ bản sao lưu trong %1$s</string>
+    <string name="mobile_settings_auto_backup">Sao lưu tự động</string>
+    <string name="mobile_settings_auto_backup_off">Không bao giờ</string>
+    <string name="mobile_settings_backup_note">Bản sao lưu chứa mọi thứ bạn thiết lập trong EMBE. Những gì thuộc về tài khoản YouTube, như đăng ký và lịch sử, vẫn nằm ở đó.</string>
+
+    <!-- Phát -->
+    <string name="mobile_settings_video_ends">Khi video kết thúc</string>
+    <string name="mobile_settings_video_ends_next">Phát video tiếp theo</string>
+    <string name="mobile_settings_video_ends_repeat">Lặp lại video</string>
+    <string name="mobile_settings_video_ends_shuffle">Phát ngẫu nhiên danh sách</string>
+    <string name="mobile_settings_video_ends_list">Hết danh sách thì dừng</string>
+    <string name="mobile_settings_video_ends_reverse">Phát danh sách từ cuối lên</string>
+    <string name="mobile_settings_video_ends_pause">Tạm dừng</string>
+    <string name="mobile_settings_video_ends_close">Đóng trình phát</string>
+    <string name="mobile_settings_background">Khi bạn rời ứng dụng</string>
+    <string name="mobile_settings_background_pip_desc">Video tiếp tục phát trong cửa sổ nhỏ</string>
+    <string name="mobile_settings_background_audio_desc">Chỉ âm thanh tiếp tục phát</string>
+    <string name="mobile_settings_remember_speed">Ghi nhớ tốc độ phát</string>
+    <string name="mobile_settings_remember_speed_channel">Cho từng kênh</string>
+    <string name="mobile_settings_remember_speed_video">Cho từng video</string>
+    <string name="mobile_settings_remember_speed_all">Giống nhau cho mọi video</string>
+    <string name="mobile_settings_remember_speed_none">Không ghi nhớ</string>
+    <string name="mobile_settings_remember_speed_none_desc">Về 1x mỗi lần mở EMBE</string>
+    <string name="mobile_settings_speed_list">Tốc độ dưới mục Tốc độ khác</string>
+    <string name="mobile_settings_speed_list_basic">Danh sách ngắn</string>
+    <string name="mobile_settings_speed_list_fine">Bước tinh chỉnh</string>
+    <string name="mobile_settings_speed_list_finest">Mỗi 0.05x</string>
+    <string name="mobile_settings_natural_voice">Giọng tự nhiên ở tốc độ khác</string>
+    <string name="mobile_settings_natural_voice_summary">Giữ cao độ giọng bình thường khi tăng hoặc giảm tốc</string>
+    <string name="mobile_settings_sleep_timer">Hẹn giờ ngủ</string>
+    <string name="mobile_settings_sleep_timer_summary">Tạm dừng %1$s sau khi bạn mở video</string>
+    <string name="mobile_settings_audio_focus">Tạm dừng khi có âm thanh khác</string>
+    <string name="mobile_settings_audio_focus_summary">Tạm dừng khi có cuộc gọi hoặc âm thanh của ứng dụng khác. Áp dụng từ video tiếp theo bạn mở</string>
+    <string name="mobile_settings_resume">Tiếp tục phát</string>
+    <string name="mobile_settings_resume_short">Tiếp tục video ngắn</string>
+    <string name="mobile_settings_resume_short_summary">Video dưới 6 phút sẽ phát từ đầu nếu không bật mục này</string>
+    <string name="mobile_settings_resume_live">Tiếp tục livestream</string>
+    <string name="mobile_settings_resume_live_summary">Xem livestream từ chỗ bạn dừng, không phải từ thời điểm phát trực tiếp</string>
+    <string name="mobile_settings_watch_page">Dưới video</string>
+    <string name="mobile_settings_hide_related">Ẩn mục Tiếp theo</string>
+    <string name="mobile_settings_hide_related_summary">Bỏ các video liên quan dưới trình phát</string>
+    <string name="mobile_settings_dislikes">Hiện số lượt không thích</string>
+    <string name="mobile_settings_dislikes_summary">Từ Return YouTube Dislike, dịch vụ nhận mã ID của video</string>
+    <string name="mobile_settings_paid_promotion">Báo khi có quảng cáo trả phí</string>
+    <string name="mobile_settings_paid_promotion_summary">Một dòng ngắn khi video thông báo có nội dung quảng cáo trả phí</string>
+
+    <!-- Chất lượng video -->
+    <string name="mobile_settings_quality_intro">Chất lượng khi video bắt đầu phát. Bạn có thể đổi cho từng video trong cài đặt trình phát.</string>
+    <string name="mobile_settings_default_quality">Chất lượng mặc định</string>
+    <string name="mobile_settings_quality_auto">Tự động (tối đa %1$dp)</string>
+    <string name="mobile_settings_quality_auto_desc">Đề xuất. Tốt nhất theo mức mạng cho phép</string>
+    <string name="mobile_settings_quality_up_to">Tối đa %1$s</string>
+    <string name="mobile_settings_quality_more_data">Tốn dữ liệu hơn</string>
+    <string name="mobile_settings_quality_less_data">Tiết kiệm dữ liệu hơn</string>
+    <string name="mobile_settings_quality_data_saver">Tiết kiệm dữ liệu</string>
+    <string name="mobile_settings_audio">Âm thanh</string>
+    <string name="mobile_settings_loudness">Cân bằng âm lượng</string>
+    <string name="mobile_settings_loudness_summary">Hạ các video lớn tiếng về mức chuẩn của YouTube</string>
+    <string name="mobile_settings_player_volume">Âm lượng trình phát</string>
+    <string name="mobile_settings_quality_data_saver_note">Khi Tiết kiệm dữ liệu của Android bật, EMBE tải đệm ít hơn trên dữ liệu di động.</string>
+
+    <!-- Phụ đề -->
+    <string name="mobile_settings_caption_style">Kiểu</string>
+    <string name="mobile_settings_caption_size">Cỡ</string>
+    <string name="mobile_settings_caption_position">Khoảng cách từ đáy</string>
+    <string name="mobile_settings_caption_per_channel">Ghi nhớ phụ đề cho từng kênh</string>
+    <string name="mobile_settings_caption_per_channel_summary">Phụ đề bạn bật sẽ chỉ tự bật lại cho kênh đó. Tắt: ngôn ngữ phụ đề cuối cùng áp dụng cho mọi video</string>
+    <string name="mobile_settings_caption_system">Cài đặt phụ đề của Android</string>
+    <string name="mobile_settings_caption_system_summary">Dùng cho kiểu Hệ thống</string>
+    <string name="mobile_settings_captions_note">Bật phụ đề hoặc chọn ngôn ngữ qua nút CC trong trình phát.</string>
+
+    <!-- SponsorBlock -->
+    <string name="mobile_settings_sponsorblock_summary">Bỏ qua các đoạn video mà cộng đồng đã đánh dấu</string>
+    <string name="mobile_settings_sponsorblock_segments">Khi một đoạn bắt đầu</string>
+    <string name="mobile_settings_segment_skip">Bỏ qua</string>
+    <string name="mobile_settings_segment_skip_notify">Bỏ qua và báo</string>
+    <string name="mobile_settings_segment_ask">Hỏi tôi</string>
+    <string name="mobile_settings_segment_nothing">Không bỏ qua</string>
+    <string name="mobile_settings_segment_marks">Vạch đánh dấu trên thanh tua</string>
+    <string name="mobile_settings_segment_marks_summary">Đánh dấu %1$d/%2$d loại</string>
+    <string name="mobile_settings_segment_marks_note">Vạch màu trên thanh tua cho biết từng loại đoạn nằm ở đâu, kể cả loại không bỏ qua.</string>
+    <string name="mobile_settings_segment_min">Không bỏ qua đoạn ngắn hơn</string>
+    <string name="mobile_settings_segment_once">Mỗi đoạn chỉ bỏ qua một lần</string>
+    <string name="mobile_settings_segment_once_summary">Nếu bạn tua lại vào đoạn đã bỏ qua, nó sẽ phát</string>
+    <string name="mobile_settings_segment_alt_server_summary">Thử mục này nếu các đoạn ngưng tải</string>
+    <string name="mobile_settings_segment_alt_server">Dùng máy chủ dự phòng</string>
+
+    <!-- DeArrow -->
+    <string name="mobile_settings_dearrow_titles">Tiêu đề đẹp hơn</string>
+    <string name="mobile_settings_dearrow_titles_summary">Thay tiêu đề câu tương tác bằng tiêu đề cộng đồng viết</string>
+    <string name="mobile_settings_dearrow_thumbnails">Ảnh đại diện đẹp hơn</string>
+    <string name="mobile_settings_dearrow_thumbnails_summary">Thay ảnh đại diện bằng khung hình cộng đồng chọn</string>
+    <string name="mobile_settings_dearrow_note">DeArrow nhận mã ID của các video bạn thấy trong danh sách.</string>
+
+    <!-- Nâng cao -->
+    <string name="mobile_settings_advanced_note">Đa số mọi người không cần các mục này. Chúng thay đổi cách EMBE phát trực tuyến và kết nối.</string>
+    <string name="mobile_settings_streaming">Phát trực tuyến</string>
+    <string name="mobile_settings_video_format">Định dạng video</string>
+    <string name="mobile_settings_buffer">Bộ đệm</string>
+    <string name="mobile_settings_buffer_low_desc">Khoảng 25 giây phía trước. Tốn bộ nhớ nhất</string>
+    <string name="mobile_settings_buffer_med_desc">Khoảng 50 giây phía trước</string>
+    <string name="mobile_settings_buffer_high_desc">Tối đa 75 giây phía trước</string>
+    <string name="mobile_settings_buffer_highest_desc">Tối đa 2 phút phía trước. Tốn bộ nhớ nhất</string>
+    <string name="mobile_settings_stall_quality">Hạ chất lượng khi bị khựng liên tục</string>
+    <string name="mobile_settings_stall_quality_summary">Hạ một bậc chất lượng sau khoảng 20 giây bị đệm. Tắt mục này có thể giúp khi dùng VPN</string>
+    <string name="mobile_settings_high_bitrate">Định dạng bitrate cao</string>
+    <string name="mobile_settings_high_bitrate_summary">Thêm các stream 1080p bitrate cao của YouTube khi video có. Tốn thêm một yêu cầu mạng</string>
+    <string name="mobile_settings_sabr">Phát bằng SABR (thử nghiệm)</string>
+    <string name="mobile_settings_sabr_summary">Giao thức mới hơn của YouTube, áp dụng từ video tiếp theo. Tốn ít dữ liệu hơn một chút</string>
+    <string name="mobile_settings_legacy_codecs">Stream một tệp</string>
+    <string name="mobile_settings_legacy_codecs_summary">Phát stream cũ một tệp, thường là 360p, không đổi chất lượng. Chỉ dành cho điện thoại rất chậm</string>
+    <string name="mobile_settings_live">Livestream</string>
+    <string name="mobile_settings_live_edge">Bắt đầu tại thời điểm phát trực tiếp</string>
+    <string name="mobile_settings_live_edge_summary">Phát sát thời điểm trực tiếp nhất, không chừa 15 giây đệm</string>
+    <string name="mobile_settings_live_hls">Phát livestream qua HLS</string>
+    <string name="mobile_settings_live_hls_summary">Có thể mượt hơn trên máy chậm. Không tua lại được, và chất lượng tối đa 1080p</string>
+    <string name="mobile_settings_player">Trình phát</string>
+    <string name="mobile_settings_controls_on_next">Hiện điều khiển khi video kế bắt đầu</string>
+    <string name="mobile_settings_controls_on_next_summary">Bảng điều khiển xuất hiện khi video tiếp theo bắt đầu</string>
+    <string name="mobile_settings_list_queue">Phát theo danh sách bạn bắt đầu</string>
+    <string name="mobile_settings_list_queue_summary">Video mở từ một danh sách phát sẽ phát tiếp phần còn lại như bạn thấy</string>
+    <string name="mobile_settings_queue_mode">Hàng đợi theo “Khi video kết thúc”</string>
+    <string name="mobile_settings_queue_mode_summary">Chọn Tạm dừng hoặc Đóng trình phát thì hàng đợi cũng dừng</string>
+    <string name="mobile_settings_chapter_popup">Bong bóng chương</string>
+    <string name="mobile_settings_chapter_popup_summary">Hiện tên từng chương khi nó bắt đầu. Chạm để nhảy sang chương kế</string>
+    <string name="mobile_settings_network">Mạng</string>
+    <string name="mobile_settings_proxy">Proxy web</string>
+    <string name="mobile_settings_proxy_summary">Đưa lưu lượng EMBE qua proxy HTTP hoặc SOCKS</string>
+    <string name="mobile_settings_dns">Tìm máy chủ YouTube</string>
+    <string name="mobile_settings_dns_ipv4">Ưu tiên IPv4</string>
+    <string name="mobile_settings_dns_ipv4_desc">Mặc định. Chữa các mạng IPv6 bị lỗi</string>
+    <string name="mobile_settings_dns_system">DNS của máy</string>
+    <string name="mobile_settings_dns_google">DNS Google</string>
+    <string name="mobile_settings_conscrypt">Conscrypt</string>
+    <string name="mobile_settings_conscrypt_summary">Thư viện bảo mật kết nối có sẵn. Có thể giúp nơi YouTube bị chặn, cùng các app như ByeByeDPI</string>
+    <string name="mobile_settings_accounts">Tài khoản</string>
+    <string name="mobile_settings_multi_profiles">Cài đặt riêng cho từng tài khoản</string>
+    <string name="mobile_settings_multi_profiles_summary">Mỗi tài khoản giữ bộ riêng, bắt đầu từ mặc định</string>
+    <string name="mobile_settings_legacy_feeds">Bảng tin kiểu cũ</string>
+    <string name="mobile_settings_legacy_feeds_summary">Tải Đăng ký, kênh và danh sách phát theo cách ứng dụng TV YouTube. Thử nếu chúng trống trơn</string>
+
+    <!-- Giới thiệu -->
+    <string name="mobile_settings_version">Phiên bản</string>
+    <string name="mobile_settings_update_notify_summary">Báo cho bạn khi có phiên bản mới</string>
+</resources>

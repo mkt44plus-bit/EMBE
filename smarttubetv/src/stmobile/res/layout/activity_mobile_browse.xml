@@ -15,7 +15,7 @@
     the system windows (solid app-colored status/nav bars), so this layout never renders
     under the bars regardless of what the player did to the display in between. -->
 
-    <!-- NEWTUBE(you-subscreen): back arrow shown (with the section's name in the title bar) only
+    <!-- EMBE(you-subscreen): back arrow shown (with the section's name in the title bar) only
          while a section opened from a You row is on screen - BrowseTopBar. GONE otherwise, and a
          GONE view collapses to a point at the start, so the wordmark keeps its 16dp inset. -->
     <ImageButton
@@ -147,7 +147,7 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/mobile_error_action"
-            style="@style/Widget.NewTube.Button.Pill"
+            style="@style/Widget.EMBE.Button.Pill"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
@@ -284,7 +284,7 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent">
 
-            <!-- NEWTUBE(issue #9): an AspectRatioFrameLayout (FIT), given the video's shape by
+            <!-- EMBE(issue #9): an AspectRatioFrameLayout (FIT), given the video's shape by
                  MiniPlayerBridge.fitToVideo: other shapes are letterboxed, not stretched. -->
             <androidx.media3.ui.AspectRatioFrameLayout
                 android:id="@+id/mobile_mini_player_frame"
@@ -312,7 +312,7 @@
                 android:padding="9dp"
                 android:src="@drawable/ic_player_pause" />
 
-            <!-- 48dp touch target, wholly inside the card (a child outside its parent gets no touches), around the same 40dp circle (was 28dp, then 40dp - NEWTUBE(touch)). -->
+            <!-- 48dp touch target, wholly inside the card (a child outside its parent gets no touches), around the same 40dp circle (was 28dp, then 40dp - EMBE(touch)). -->
             <ImageButton
                 android:id="@+id/mobile_mini_close"
                 android:layout_width="48dp"
